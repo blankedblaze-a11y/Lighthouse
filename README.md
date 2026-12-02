@@ -4,7 +4,7 @@
 
 Open Lighthouse on your console, type the address it shows into a browser on your PC or phone, and your SD card shows up as a web page. No FTP app, no rebooting out of Aurora, no pulling the SD card.
 
-**Latest version: 0.0.2** (test version)
+**Latest version: 0.0.3** (test version)
 
 ## Features
 
@@ -22,7 +22,7 @@ Open Lighthouse on your console, type the address it shows into a browser on you
 
 ## Install
 
-1. Download `Lighthouse.bin` from [Releases](../../releases/latest).
+1. Download `Lighthouse.bin` from [Releases](../../releases).
 2. Copy it to `SD:/Aurora/Apps/C/`.
 3. Open Lighthouse from the Aurora Home Menu.
 
@@ -56,6 +56,9 @@ Keep the console's lid open while it's running.
 | Active theme | `Aurora/theme.txt` |
 
 ## Changelog
+
+**0.0.3**
+- Animated Home Menu banner
 
 **0.0.2**
 - Fixed pages arriving cut off (blank page in the browser)
